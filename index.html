@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2b4ff5">
+<meta name="demo" content="fictitious clinic — portfolio sample">
+<meta name="dib-build" content="v1">
+<meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+<title>نسخة تجريبية — نموذج موقع حجز لعيادة أسنان</title>
+<meta name="description" content="نسخة تجريبية من موقع حجز لعيادة أسنان: بيانات وهمية، والحجز مش بيتبعت لأي عيادة.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css?v=v1">
+</head>
+<body>
+<a class="skip" href="#booking">تخطي إلى الحجز</a>
+
+<div class="strip demo-strip">
+  <div class="wrap">
+    <span class="strip-txt" data-i18n="demo_strip">نسخة تجريبية — نموذج تصميم</span>
+    <span class="demo-badge" data-i18n="demo_badge">بيانات وهمية</span>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Dr Sara Fouad">
+      <img src="mark.svg" alt="" width="40" height="40">
+      <span class="brand-txt">
+        <b data-i18n="brand">د. سارة فؤاد</b>
+        <i data-i18n="brand_sub">طب وتجميل الأسنان</i>
+      </span>
+    </a>
+    <nav class="nav" aria-label="main">
+      <a href="#services" data-i18n="nav_services">الخدمات</a>
+      <a href="#doctor" data-i18n="nav_doctor">عن الطبيب</a>
+      <a href="#contact" data-i18n="nav_contact">بيانات العيادة</a>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="langAr" class="lang-b on" aria-pressed="true">ع</button>
+        <button type="button" id="langEn" class="lang-b" aria-pressed="false">EN</button>
+      </div>
+      <a class="ico call-ico" id="callIco" href="#" aria-label="اتصل بالعيادة" data-i18n-aria="call">
+        <svg class="i" aria-hidden="true"><use href="#i-phone"></use></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero_eyebrow">الإسكندرية · سموحة</p>
+        <span class="demo-pill" data-i18n="demo_pill">نسخة تجريبية</span>
+        <h1 data-i18n="hero_h1">ابتسامتك تبدأ بموعد</h1>
+        <p class="lede" data-i18n="hero_p">احجز مع د. سارة فؤاد في خطوتين: اختار الخدمة واليوم والوقت، وهنبعتلك رسالة حجز جاهزة على واتساب العيادة.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#booking" data-i18n="hero_cta">احجز موعدك</a>
+          <a class="btn btn-ghost" id="heroCall" href="#" data-i18n="hero_call">اتصل بالعيادة</a>
+        </div>
+        <p class="tiny muted" data-i18n="hero_note">الحجز على واتساب — من غير تحويل ولا تسجيل حساب.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card">
+          <span class="ring"></span>
+          <img src="mark.svg" alt="" width="320" height="320">
+          <span class="art-cap" data-i18n="hero_card_cap">عيادة أسنان</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="creds" aria-label="credentials">
+    <div class="wrap creds-row" id="credsRow"></div>
+  </section>
+
+  <section class="sec" id="services">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="svc_eyebrow">الخدمات</p>
+      <h2 data-i18n="svc_h">الخدمات المتاحة</h2>
+      <p class="sec-p" data-i18n="svc_p">العلاجات اللي بتقدمها العيادة.</p>
+      <div class="svc-grid" id="svcGrid"></div>
+    </div>
+  </section>
+
+  <section class="sec doctor" id="doctor">
+    <div class="wrap doc-grid">
+      <div class="doc-card">
+        <img src="mark.svg" alt="" width="120" height="120">
+        <div>
+          <h2 data-i18n="doc_h">د. سارة فؤاد</h2>
+          <p data-i18n="doc_p">أخصائية أسنان في سموحة بالإسكندرية. بتقدم علاجات الأسنان التجميلية وتأهيل الفم الكامل.</p>
+          <p class="muted" data-i18n="doc_p2">الحجز بيتم على واتساب العيادة، والموعد بيتأكد من العيادة قبل الحضور.</p>
+          <a class="link-arrow" id="fbLink" href="#" target="_blank" rel="noopener" hidden><span data-i18n="doc_link">صفحة العيادة على فيسبوك</span><svg class="i" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+      <div class="how">
+        <p class="eyebrow" data-i18n="how_eyebrow">طريقة الحجز</p>
+        <h3 data-i18n="how_h">٣ خطوات بس</h3>
+        <ol class="steps">
+          <li><b>1</b><div><strong data-i18n="how_1_t">اختار الخدمة</strong><span data-i18n="how_1_d">من قائمة الخدمات المتاحة في العيادة.</span></div></li>
+          <li><b>2</b><div><strong data-i18n="how_2_t">حدد اليوم والوقت</strong><span data-i18n="how_2_d">اليوم المفضل والوقت اللي يناسبك.</span></div></li>
+          <li><b>3</b><div><strong data-i18n="how_3_t">ابعت على واتساب</strong><span data-i18n="how_3_d">الرسالة جاهزة — تفتح واتساب وتبعتها للعيادة.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec book" id="booking">
+    <div class="wrap">
+      <div class="book-card">
+        <p class="eyebrow" data-i18n="bk_eyebrow">الحجز</p>
+        <h2 data-i18n="bk_h">احجز موعدك</h2>
+        <p class="sec-p" data-i18n="bk_p">املأ البيانات وهنجهزلك رسالة الحجز على واتساب العيادة.</p>
+
+        <form id="bkForm" novalidate>
+          <div class="f-row">
+            <div class="field">
+              <label for="f-name" data-i18n="f_name">الاسم بالكامل</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="اكتب اسمك" data-i18n-ph="f_name_ph" aria-describedby="e-name">
+              <p class="err" id="e-name" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone" data-i18n="f_phone">رقم الموبايل</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="01xxxxxxxxx" data-i18n-ph="f_phone_ph" aria-describedby="e-phone">
+              <p class="err" id="e-phone" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-service" data-i18n="f_service">الخدمة</label>
+            <select id="f-service" name="service" aria-describedby="e-service"></select>
+            <p class="err" id="e-service" role="alert"></p>
+          </div>
+
+          <div class="f-row">
+            <div class="field">
+              <label for="f-day" data-i18n="f_day">اليوم المفضل</label>
+              <input id="f-day" name="day" type="date" aria-describedby="e-day">
+              <div class="chips" id="dayChips">
+                <button type="button" class="chip" data-days="0" data-i18n="f_today">النهاردة</button>
+                <button type="button" class="chip" data-days="1" data-i18n="f_tomorrow">بكرة</button>
+              </div>
+              <p class="err" id="e-day" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-time" data-i18n="f_time">الوقت المفضل</label>
+              <input id="f-time" name="time" type="time" step="900" aria-describedby="e-time">
+              <p class="err" id="e-time" role="alert"></p>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit" data-i18n="bk_submit">تجهيز طلب الحجز</button>
+          <p class="tiny muted center mt8" data-i18n="bk_secure">بياناتك بتتبعت للعيادة على واتساب بس.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="ct_eyebrow">بيانات العيادة</p>
+      <h2 data-i18n="ct_h">مكان العيادة والتواصل</h2>
+      <div class="info">
+        <div class="info-row">
+          <span class="info-ico"><svg class="i" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+          <div>
+            <b data-i18n="ct_phone">الموبايل وواتساب</b>
+            <span id="ctPhone" class="val ph" dir="ltr">01xxxxxxxxx</span>
+            <a id="ctWa" class="sub-link" href="#" target="_blank" rel="noopener" data-i18n="ct_wa" hidden>افتح واتساب</a>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-ico"><svg class="i" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+          <div>
+            <b data-i18n="ct_addr">العنوان</b>
+            <span class="val" id="ctAddr">شارع الزهور، سموحة، الإسكندرية</span>
+            <span class="val sub" id="ctAddrNote">الدور الثالث، أعلى صيدلية النور</span>
+            <a id="ctMap" class="sub-link" href="#" target="_blank" rel="noopener" data-i18n="ct_map" hidden>افتح على خرائط جوجل</a>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-ico"><svg class="i" aria-hidden="true"><use href="#i-clock"></use></svg></span>
+          <div>
+            <b data-i18n="ct_hours">المواعيد</b>
+            <span class="val" id="ctHours">بتتأكد مع العيادة وقت الحجز</span>
+            <span class="val sub" id="ctHoursNote">في النسخة الحقيقية بتتأكد من العيادة على واتساب.</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <span class="info-ico"><svg class="i" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+          <div>
+            <b data-i18n="ct_mail">الإيميل</b>
+            <span id="ctMail" class="val ph" dir="ltr">clinic@example.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-brand">
+      <img src="mark.svg" alt="" width="44" height="44">
+      <div>
+        <b data-i18n="brand">د. سارة فؤاد</b>
+        <span data-i18n="ft_tag">عيادة أسنان — سموحة، الإسكندرية</span>
+      </div>
+    </div>
+    <div class="ftr-links">
+      <a href="#services" data-i18n="nav_services">الخدمات</a>
+      <a href="#booking" data-i18n="nav_book">احجز موعد</a>
+      <a id="ftCall" href="#" data-i18n="call">اتصل بالعيادة</a>
+    </div>
+    <p class="ftr-base"><span id="yr">2026</span> · <span data-i18n="ft_rights">كل الحقوق محفوظة</span></p>
+  </div>
+</footer>
+
+<div class="botbar" id="botbar">
+  <a class="btn btn-primary" href="#booking" data-i18n="nav_book">احجز موعد</a>
+  <a class="btn btn-ghost btn-call" id="botCall" href="#" aria-label="اتصل بالعيادة" data-i18n-aria="call">
+    <svg class="i" aria-hidden="true"><use href="#i-phone"></use></svg>
+  </a>
+</div>
+
+<div class="sheet-bg" id="sheetBg" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetH" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <h3 id="sheetH" data-i18n="sheet_h">طلب الحجز جاهز</h3>
+    <button type="button" class="ico" id="sheetClose" aria-label="إغلاق"><svg class="i" aria-hidden="true"><use href="#i-close"></use></svg></button>
+  </div>
+  <div class="sheet-body">
+    <p class="sheet-p" data-i18n="sheet_p">افتح واتساب وابعت الرسالة للعيادة، وهي هتأكدلك الموعد.</p>
+    <pre class="msg" id="msgBox" dir="auto"></pre>
+    <p class="warn" id="noWa" hidden data-i18n="no_wa">رقم واتساب العيادة لسه مش متسجل على الموقع.</p>
+  </div>
+  <div class="sheet-foot">
+    <button type="button" class="btn btn-ghost" id="copyBtn" data-i18n="sheet_copy">نسخ الرسالة</button>
+    <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">
+      <svg class="i" aria-hidden="true"><use href="#i-wa"></use></svg><span data-i18n="sheet_send">إرسال على واتساب</span>
+    </a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5c.7 0 1.3.4 1.5 1l1 2.4c.2.6 0 1.2-.5 1.6l-1 .8c-.3.2-.3.5-.2.8a12 12 0 0 0 5.4 5.4c.3.1.6.1.8-.2l.8-1c.4-.5 1-.7 1.6-.5l2.4 1c.6.2 1 .8 1 1.5v1.6c0 1-.8 1.9-1.9 1.8C10.5 19.9 4.1 13.5 3.4 5.4c-.1-1 .8-1.9 1.8-1.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3.6a8.3 8.3 0 0 0-7.1 12.6L3.8 20l3.9-1a8.3 8.3 0 1 0 4.3-15.4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8.7c.3 0 .5.1.7.5l.5 1c.1.3 0 .5-.1.7l-.4.4c-.1.2-.2.3-.1.5.4.8 1.1 1.5 1.9 1.9.2.1.4 0 .5-.1l.4-.4c.2-.2.4-.2.7-.1l1 .5c.4.2.5.4.5.7 0 .7-.6 1.3-1.3 1.3-2.3 0-4.9-2.6-4.9-4.9 0-.7.6-1.3 1.3-1.3z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.6V12l3 1.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.4" y="5.6" width="17.2" height="12.8" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.4 7.4 12 13l7.6-5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M12 3.4c-1.6 0-2.5.9-4 .9-1.4 0-2.3-.9-3.5-.9C2.8 3.4 2 4.9 2 6.8c0 2 .8 3.3 1.4 5 .5 1.5.6 4.2 1.6 4.2s1.1-2.4 1.6-3.7c.3-.9.8-1.3 1.4-1.3s1.1.4 1.4 1.3c.5 1.3.6 3.7 1.6 3.7s1.1-2.7 1.6-4.2c.6-1.7 1.4-3 1.4-5 0-1.9-.8-3.4-2.5-3.4-1.2 0-2.1.9-3.5.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-laser" viewBox="0 0 24 24"><path d="M12 3.2l1.8 4.6 4.6 1.8-4.6 1.8L12 16l-1.8-4.6L5.6 9.6l4.6-1.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M17.6 15.4l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-root" viewBox="0 0 24 24"><path d="M12 3.4c-1.6 0-2.5.9-4 .9-1.4 0-2.3-.9-3.5-.9C2.8 3.4 2 4.9 2 6.8c0 2 .8 3.3 1.4 5 .5 1.5.6 4.2 1.6 4.2s1.1-2.4 1.6-3.7c.3-.9.8-1.3 1.4-1.3s1.1.4 1.4 1.3c.5 1.3.6 3.7 1.6 3.7s1.1-2.7 1.6-4.2c.6-1.7 1.4-3 1.4-5 0-1.9-.8-3.4-2.5-3.4-1.2 0-2.1.9-3.5.9z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 9.2h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-scaling" viewBox="0 0 24 24"><path d="M11.6 3.4s5.2 5 5.2 8.6a5.2 5.2 0 0 1-10.4 0c0-3.6 5.2-8.6 5.2-8.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18.8 15.4l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5-1.5-.6 1.5-.6z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-airflow" viewBox="0 0 24 24"><path d="M3.4 8.6h9.2a2.6 2.6 0 1 0-2.6-2.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M3.4 12.4h12.4a2.8 2.8 0 1 1-2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M3.4 16.2h5.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-rehab" viewBox="0 0 24 24"><path d="M12 3.6l8 4.2-8 4.2-8-4.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 12.2l8 4.2 8-4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 16.4l8 4.2 8-4.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3.4l7 2.6v5.4c0 4.2-2.9 7.6-7 9.2-4.1-1.6-7-5-7-9.2V6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.6 11.8l2.4 2.4 4.4-4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-exam" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.8 15.8L20.4 20.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+
+<script src="site.js?v=v1"></script>
+<script src="app.js?v=v1"></script>
+</body>
+</html>
